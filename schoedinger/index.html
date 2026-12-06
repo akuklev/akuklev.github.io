@@ -56,25 +56,31 @@
     </section>
     <form id="controls">
       <section class="view-controls" aria-labelledby="stationary-title">
-        <h2 id="stationary-title" data-text="stationary">Stationary wavefunctions</h2>
-        <fieldset class="modes" aria-label="Wave display" data-aria="waveDisplay">
-          <label>
-            <input type="checkbox" name="display" value="real" checked>
-            <span data-text="real">Real part</span>
-            <math data-equation="real-part"><mi>ℜ</mi><mi>ψ</mi></math>
-          </label>
-          <label>
-            <input type="checkbox" name="display" value="density">
-            <span data-text="density">Density</span>
-            <math data-equation="density"><msup><mrow><mo>|</mo><mi>ψ</mi><mo>|</mo></mrow><mn>2</mn></msup></math>
-          </label>
-        </fieldset>
-        <details id="custom-energy" open>
-          <summary data-text="customEnergy">Also show a custom energy solution</summary>
-          <fieldset id="selection" aria-label="Selected solution" data-aria="selected">
-            <fixed-energy-controls for="primary" hide-level-selector></fixed-energy-controls>
+        <header class="stationary-heading">
+          <h2 id="stationary-title" data-text="stationary">Stationary wavefunctions</h2>
+          <button type="button" id="stationary-visibility" aria-expanded="true"
+                  aria-controls="primary stationary-options" aria-label="Hide widget" title="Hide widget">—</button>
+        </header>
+        <div id="stationary-options">
+          <fieldset class="modes" aria-label="Wave display" data-aria="waveDisplay">
+            <label>
+              <input type="checkbox" name="display" value="real" checked>
+              <span data-text="real">Real part</span>
+              <math data-equation="real-part"><mi>ℜ</mi><mi>ψ</mi></math>
+            </label>
+            <label>
+              <input type="checkbox" name="display" value="density">
+              <span data-text="density">Density</span>
+              <math data-equation="density"><msup><mrow><mo>|</mo><mi>ψ</mi><mo>|</mo></mrow><mn>2</mn></msup></math>
+            </label>
           </fieldset>
-        </details>
+          <details id="custom-energy" open>
+            <summary data-text="customEnergy">Also show a custom energy solution</summary>
+            <fieldset id="selection" aria-label="Selected solution" data-aria="selected">
+              <fixed-energy-controls for="primary" hide-level-selector></fixed-energy-controls>
+            </fieldset>
+          </details>
+        </div>
       </section>
       <div class="transport" role="group" aria-label="Time controls" data-aria="timeControls">
         <button type="button" name="play" aria-label="Play" title="Play" aria-pressed="false">▶︎</button>
