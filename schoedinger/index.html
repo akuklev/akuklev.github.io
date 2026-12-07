@@ -50,7 +50,7 @@
 
   <potential-selector potential-id="lab" for="primary"></potential-selector>
 
-  <div class="experiment">
+  <div class="experiment" data-stationary-layout>
     <section class="plot" aria-label="Solution plot" data-aria="plot">
       <schroedinger-widget id="primary" potential-id="lab" view="real" energy="8"></schroedinger-widget>
     </section>
@@ -85,7 +85,7 @@
       <div class="transport" role="group" aria-label="Time controls" data-aria="timeControls">
         <button type="button" name="play" aria-label="Play" title="Play" aria-pressed="false">▶︎</button>
         <button type="button" name="resetTime" aria-label="Stop" title="Stop" data-aria="stop">⏹︎</button>
-        <label><span data-text="timeFs">Time, fs</span>
+        <label><span data-text="timeFs">Time,&nbsp;fs</span>
           <input name="time" type="number" step="any" value="0"></label>
       </div>
     </form>
