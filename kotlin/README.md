@@ -13,7 +13,7 @@ structured concurrency used in Kotlin
 illustrate one of the pillars of great programming language design:
 endorse correct-by-construction software design, foster clarity and predictability, aid reasoning.
 
-The first three proposals can be seen as an introduction of far-reaching contracts 
+The first three proposals can be seen as an introduction of far-reaching contracts
 that both foster correctness by construction and set the stage for statically
 verifiable contracts
 (see also [Usability Barriers for Liquid Types by J. Aldrich et al.](https://dl.acm.org/doi/10.1145/3729327)):
@@ -78,4 +78,3 @@ Lastly, we propose semantic and syntactic extensions to reach into areas where P
   and backward compatible with [PGF/TikZ](https://en.wikipedia.org/wiki/PGF/TikZ#Gallery)
   (and ultimately Donald Knuth's METAFONT), helping to incorporate dynamic illustrations
   into interactive textbooks and educational apps.
-
